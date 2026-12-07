@@ -14,7 +14,9 @@
     <div class="posts">
       {% for post in posts %}
         <article class="post">
-          {% if post.image %}<img src="{{ post.image.url }}" alt="Detection image for {{ post.title }}" />{% endif %}
+          {% if post.image %}
+          <img src="{% url 'private_post_image' post.id %}" alt="Detection image for {{ post.title }}" />
+          {% endif %}
           <div><h2>{{ post.title }}</h2><p>{{ post.text }}</p>
           <time datetime="{{ post.created_date|date:'c' }}">{{ post.created_date|date:'Y-m-d H:i:s' }}</time></div>
         </article>
