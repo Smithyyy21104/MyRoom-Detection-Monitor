@@ -1,0 +1,27 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detection Event History</title>
+  <link rel="stylesheet" href="{% static 'blog/style.css' %}" />
+</head>
+<body>
+  <header><h1>Detection Event History</h1><p>Authenticated Django records | Local / PythonAnywhere</p></header>
+  <main>
+    <section class="toolbar"><span>Welcome, {{ request.user.username }}</span><a href="/admin/">Admin</a></section>
+    <div class="posts">
+      {% for post in posts %}
+        <article class="post">
+          {% if post.image %}<img src="{{ post.image.url }}" alt="Detection image for {{ post.title }}" />{% endif %}
+          <div><h2>{{ post.title }}</h2><p>{{ post.text }}</p>
+          <time datetime="{{ post.created_date|date:'c' }}">{{ post.created_date|date:'Y-m-d H:i:s' }}</time></div>
+        </article>
+      {% empty %}
+        <p class="empty">No detections yet. Use the Edge monitor to post a real webcam event.</p>
+      {% endfor %}
+    </div>
+  </main>
+</body>
+</html>
