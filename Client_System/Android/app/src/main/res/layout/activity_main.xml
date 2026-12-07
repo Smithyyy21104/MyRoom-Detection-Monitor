@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:layout_width="match_parent"
+    android:layout_height="match_parent" android:background="#F8F9FA">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:paddingStart="22dp" android:paddingTop="22dp" android:paddingBottom="16dp"
+        android:text="My Room" android:textSize="25sp" android:textStyle="bold"
+        android:textColor="#18212B" />
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E6E9ED" />
+    <FrameLayout android:id="@+id/pageContainer" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1" />
+    <LinearLayout android:id="@+id/bottomNavigation" android:layout_width="match_parent"
+        android:layout_height="62dp" android:orientation="horizontal" android:background="#FFFFFF">
+        <TextView android:id="@+id/tabHome" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="match_parent" android:gravity="center" android:text="Home"
+            android:textColor="@color/tab_selector" android:textSize="14sp" android:clickable="true" android:focusable="true" />
+        <TextView android:id="@+id/tabHistory" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="match_parent" android:gravity="center" android:text="History"
+            android:textColor="@color/tab_selector" android:textSize="14sp" android:clickable="true" android:focusable="true" />
+        <TextView android:id="@+id/tabSettings" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="match_parent" android:gravity="center" android:text="Settings"
+            android:textColor="@color/tab_selector" android:textSize="14sp" android:clickable="true" android:focusable="true" />
+    </LinearLayout>
+</LinearLayout>

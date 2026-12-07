@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Settings" android:textSize="22sp" android:textStyle="bold" android:textColor="#18212B" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="18dp" android:text="Django connection" android:textStyle="bold"
+            android:textColor="#18212B" android:textSize="16sp" />
+        <EditText android:id="@+id/urlInput" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="10dp" android:hint="https://yourname.pythonanywhere.com"
+            android:singleLine="true" android:inputType="textUri" android:textSize="14sp" />
+        <EditText android:id="@+id/tokenInput" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:hint="API token (not saved)" android:singleLine="true"
+            android:inputType="textPassword" android:saveEnabled="false" android:textSize="14sp" />
+        <Button android:id="@+id/connectButton" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="14dp" android:text="Connect / Refresh" android:textAllCaps="false" />
+        <TextView android:id="@+id/settingsStatus" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:text="Not connected" android:textSize="13sp" android:textColor="#64748B" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp"
+            android:text="Notifications" android:textStyle="bold" android:textSize="16sp" android:textColor="#18212B" />
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/personAlertsSwitch"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="10dp" android:text="Person alerts"
+            android:textColor="#18212B" android:textSize="14sp" />
+        <TextView android:id="@+id/alertsStatus"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="5dp" android:text="Off"
+            android:textSize="13sp" android:textColor="#64748B" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp"
+            android:text="Privacy &amp; Storage" android:textStyle="bold" android:textSize="16sp" android:textColor="#18212B" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="7dp"
+            android:text="A 7-day server cleanup command is available. Automatic scheduling depends on hosting. API tokens are not saved; image caching is disabled."
+            android:textSize="14sp" android:textColor="#64748B" />
+        <Button android:id="@+id/disconnectButton" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="28dp" android:text="Disconnect" android:textAllCaps="false" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"
+    android:background="@drawable/white_card" android:padding="10dp" android:layout_marginBottom="10dp">
+    <ImageView android:id="@+id/eventImage" android:layout_width="76dp" android:layout_height="76dp"
+        android:scaleType="centerCrop" android:background="#E5E9EE" android:contentDescription="Event thumbnail" />
+    <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="match_parent"
+        android:orientation="vertical" android:gravity="center_vertical" android:paddingStart="14dp">
+        <TextView android:id="@+id/eventTitle" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Person" android:textStyle="bold" android:textSize="16sp" android:textColor="#18212B" />
+        <TextView android:id="@+id/eventDate" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="6dp" android:text="Date" android:textSize="13sp" android:textColor="#64748B" />
+        <TextView android:id="@+id/eventSubtitle" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" android:text="Event" android:textSize="12sp" android:textColor="#94A3B8" />
+    </LinearLayout>
+</LinearLayout>

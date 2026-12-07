@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "67578724550",
+    "project_id": "myroom-c4213",
+    "storage_bucket": "myroom-c4213.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:67578724550:android:feca7da0f397d4e0f517c7",
+        "android_client_info": {
+          "package_name": "com.example.intrudermonitor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6S-sYl1Ikf3VNAfauC346qiAyVl0O2zY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

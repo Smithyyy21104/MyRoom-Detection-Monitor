@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="20dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+            android:text="Event History" android:textColor="#18212B" android:textStyle="bold" android:textSize="22sp" />
+        <TextView android:id="@+id/historyRefresh" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Refresh" android:textColor="#2563EB" android:padding="6dp" android:clickable="true" android:focusable="true" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginTop="18dp">
+        <TextView android:id="@+id/filterAll" style="@style/FilterChip" android:text="All" />
+        <TextView android:id="@+id/filterPerson" style="@style/FilterChip" android:text="Person" />
+        <TextView android:id="@+id/filterAnimals" style="@style/FilterChip" android:text="Animals" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="12dp">
+        <TextView android:id="@+id/filterDate" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+            android:text="Choose date" android:background="@drawable/white_card" android:textColor="#18212B"
+            android:padding="12dp" android:clickable="true" android:focusable="true" />
+        <TextView android:id="@+id/filterClearDate" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Clear" android:textColor="#2563EB" android:padding="12dp" android:clickable="true" android:focusable="true" />
+    </LinearLayout>
+    <TextView android:id="@+id/historyStatus" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="10dp" android:textSize="12sp" android:textColor="#64748B" />
+    <TextView android:id="@+id/historyEmpty" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="24dp" android:text="No events yet" android:textSize="14sp"
+        android:textColor="#64748B" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/postsList"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:clipToPadding="false" android:layout_marginTop="10dp" />
+</LinearLayout>

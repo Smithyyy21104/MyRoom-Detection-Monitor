@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <TextView android:id="@+id/detailBack" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="‹  Back to History" android:textColor="#2563EB" android:textSize="16sp"
+            android:paddingBottom="14dp" android:clickable="true" android:focusable="true" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Event Detail" android:textSize="22sp" android:textStyle="bold" android:textColor="#18212B" />
+        <ImageView android:id="@+id/detailImage" android:layout_width="match_parent" android:layout_height="250dp"
+            android:layout_marginTop="18dp" android:scaleType="centerCrop" android:background="#EDF0F4"
+            android:contentDescription="Detection event photo" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:layout_marginTop="15dp" android:background="@drawable/white_card"
+            android:padding="16dp">
+            <TextView android:id="@+id/detailCategory" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Person" android:textColor="#18212B" android:textStyle="bold" android:textSize="18sp" />
+            <TextView android:id="@+id/detailDate" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="9dp" android:textColor="#64748B" android:textSize="14sp" />
+            <TextView android:id="@+id/detailTitle" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="9dp" android:textColor="#64748B" android:textSize="13sp" />
+            <TextView android:id="@+id/detailId" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="9dp" android:textColor="#64748B" android:textSize="13sp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
