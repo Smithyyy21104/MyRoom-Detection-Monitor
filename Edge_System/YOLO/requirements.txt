@@ -1,0 +1,4 @@
+# Install YOLOv5's own requirements separately from its cloned repository.
+requests>=2.31,<3
+python-dotenv>=1.0,<2
+opencv-python>=4.8,<5
