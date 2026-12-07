@@ -1,0 +1,35 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+local.properties
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+*.sqlite3
+media/
+staticfiles/
+
+# Edge captures and model assets
+Edge_System/YOLO/yolov5/
+Edge_System/YOLO/*.pt
+Edge_System/YOLO/captures/
+Edge_System/YOLO/runs/
+
+# Android build output and IDE state
+.gradle/
+.idea/
+**/build/
+*.iml
+.DS_Store

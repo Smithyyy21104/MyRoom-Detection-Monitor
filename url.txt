@@ -1,0 +1,3 @@
+# Fill only after actual deployment; this file must NOT contain passwords/tokens.
+Service URL: (pending)
+Git URL: (pending)
